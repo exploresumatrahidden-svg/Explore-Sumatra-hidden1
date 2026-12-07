@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Review Admin | Explore Sumatra Hidden</title>
+<meta name="robots" content="noindex,nofollow">
+<link rel="icon" href="logo.png">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,800&family=Figtree:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="reviews.css">
+</head><body class="rv-page">
+<header class="rv-top"><div class="rv-wrap"><a class="rv-logo" href="index.html"><img src="logo.png" alt="Explore Sumatra Hidden logo"><span>Explore Sumatra Hidden</span></a><button type="button" id="out" hidden>Sign out</button></div></header>
+<main class="rv-wrap">
+<form class="rv-form" id="login" style="max-width:420px"><h2>Admin sign in</h2>
+<label>Email<input type="email" id="email" required autocomplete="username"></label>
+<label>Password<input type="password" id="pass" required autocomplete="current-password"></label>
+<button class="rv-btn">Sign in</button><p class="rv-msg" id="lmsg" role="alert" hidden></p></form>
+<div id="dash" hidden>
+<h1 style="margin-top:32px">Review dashboard</h1>
+<div class="rv-summary" id="summary" style="max-width:780px"></div>
+<div class="rv-counts" id="tabs"></div>
+<div class="rv-tools" style="margin-top:0"><input type="search" id="q" placeholder="Search reviews" aria-label="Search reviews"><button type="button" class="rv-btn rv-line" id="reload">Refresh</button></div>
+<p class="rv-msg" id="msg" role="alert" hidden></p>
+<div class="rv-grid" id="list"></div>
+<div class="rv-actions"><button type="button" class="rv-btn rv-line" id="more" hidden>Load more</button></div>
+</div></main>
+<dialog class="rv-box" id="box" aria-label="Photo"><button type="button" aria-label="Close">✕</button><img alt=""></dialog>
+<script src="reviews-config.js"></script><script src="reviews.js"></script><script src="admin.js"></script>
+</body></html>
